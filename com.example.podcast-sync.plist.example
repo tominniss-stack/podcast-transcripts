@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.podcast-sync</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/path/to/podcast_transcripts/run_sync.sh</string>
+    </array>
+    <!-- Run once every 24 hours (86400 seconds) -->
+    <key>StartInterval</key>
+    <integer>86400</integer>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>/path/to/podcast_transcripts/podcast_sync.log</string>
+    <key>StandardErrorPath</key>
+    <string>/path/to/podcast_transcripts/podcast_sync_error.log</string>
+    <key>WorkingDirectory</key>
+    <string>/path/to/podcast_transcripts</string>
+</dict>
+</plist>

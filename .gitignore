@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+downloads/
+temp/
+temp_audio/
+feed.xml
+feeds.conf
+*.log
+*.plist
+!*.plist.example
+.DS_Store

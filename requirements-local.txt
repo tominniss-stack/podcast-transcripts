@@ -1,0 +1,2 @@
+# Optional dependency for 100% offline local transcription (STT_PROVIDER=local-whisper)
+faster-whisper>=1.0.0
